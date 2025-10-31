@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Custom styles for the login page */
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  /* width: 100%; */
+  width: 100vw;
+  /* overflow-x: hidden; */
+}
+
+/* Ensure smooth transitions */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Full width utilities */
+.w-full {
+  width: 100% !important;
+}
+
+.h-screen {
+  height: 100vh;
+}
+
+/* Remove any max-width constraints */
+.max-w-none {
+  max-width: none !important;
+}
+
+/* Custom scrollbar for demo accounts if needed */
+.demo-accounts::-webkit-scrollbar {
+  width: 6px;
+}
+
+.demo-accounts::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.demo-accounts::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.demo-accounts::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
